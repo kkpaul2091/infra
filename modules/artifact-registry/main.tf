@@ -11,6 +11,7 @@ resource "google_artifact_registry_repository" "docker_repo" {
     environment = "dev"
     managed_by  = "terraform"
     service     = each.value
+    Tested_by   = "terraform"
   }
 }
 
