@@ -7,6 +7,10 @@ resource "google_artifact_registry_repository" "docker_repo" {
   repository_id = each.value
   description   = "${each.value} Docker repository"  
   format        = var.format
+  labels = {
+    environment = "dev"
+    managed_by  = "terraform"
+  }
 }
 
 locals {

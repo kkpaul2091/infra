@@ -8,12 +8,7 @@ variable "location" {
   type        = string
   default     = "australia-southeast2"
 }
-/*
-variable "repository_id" {
-  description = "Artifact Registry repository ID"
-  type        = string
-}
-*/
+
 variable "description" {
   description = "Description of the Artifact Registry repository"
   type        = string
