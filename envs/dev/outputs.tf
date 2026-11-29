@@ -77,3 +77,10 @@ output "artifact_registry_writers" {
   description = "Service accounts with Artifact Registry writer access"
   value       = module.artifact_registry.writers
 }
+
+
+output "artifact_registry_labels" {
+  description = "Artifact Registry repository labels"
+  value       = module.artifact_registry.repository_labels
+}
+

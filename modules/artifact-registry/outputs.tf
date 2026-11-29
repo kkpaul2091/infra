@@ -8,7 +8,6 @@ output "repository_ids" {
   }
 }
 
-
 # Repository Names
 output "repository_names" {
   description = "Artifact Registry repository names"
@@ -30,6 +29,15 @@ output "repository_locations" {
   }
 }
 
+# Repository Labels
+output "repository_labels" {
+ description = "Artifact Registry repository labels"
+  
+  value = {
+       for key, repo in google_artifact_registry_repository.docker_repo :
+       key => repo.labels
+   }
+}
 
 # Repository URLs
 output "repository_urls" {
